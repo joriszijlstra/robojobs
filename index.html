@@ -1012,8 +1012,63 @@ footer .meta a:hover{color:var(--fg)}
 
 </style>
 <script>document.documentElement.className+=" js"</script>
+<meta name="robots" content="noindex,nofollow">
+<!-- Wachtwoordscherm. Wachtwoord wijzigen: zet in GATE_HASH de SHA-256 van het nieuwe wachtwoord
+     (Terminal: printf 'NieuwWachtwoord' | shasum -a 256). Let op: dit is een drempel, geen echte beveiliging. -->
+<script>
+window.GATE_HASH="ae0fb44c484758bed3cc85568309e7844a0f4ccdb71fb14a9ce3a0ed1bb7bf1d";
+try{if(localStorage.getItem("rs-gate")!==GATE_HASH)document.documentElement.classList.add("locked")}catch(e){document.documentElement.classList.add("locked")}
+</script>
+<style>
+#gate{display:none}
+html.locked,html.locked body{overflow:hidden!important;height:100%}
+html.locked body>*:not(#gate){filter:blur(26px) saturate(1.15);pointer-events:none;user-select:none}
+html.locked #gate{display:grid}
+#gate{position:fixed;inset:0;z-index:9999;place-items:center;padding:20px;background:radial-gradient(120% 90% at 50% 40%,rgba(14,22,27,.35),rgba(14,22,27,.82))}
+#gate .g-card{width:100%;max-width:400px;background:rgba(22,34,42,.86);border:1px solid var(--line);border-radius:var(--r-lg);padding:34px 30px 28px;box-shadow:0 30px 80px rgba(0,0,0,.45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+#gate .wm{margin-bottom:26px}
+#gate h1{font-size:34px}
+#gate p{margin-top:10px;color:var(--muted);font-size:16px}
+#gate form{margin-top:24px;padding:0;display:grid;grid-template-columns:1fr;gap:12px}#gate .g-card{padding-bottom:22px}
+#gate label{font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+#gate input{width:100%;height:52px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--fg);padding:0 16px;font:500 18px var(--body);outline:none;transition:border-color .2s}
+#gate input:focus{border-color:var(--cyan)}
+#gate .btn{width:100%;height:52px}
+#gate .g-err{min-height:22px;font-size:15px;color:#ec6b6b}
+#gate.shake .g-card{animation:gshake .4s}
+@keyframes gshake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+#gate.open{display:grid;opacity:0;transition:opacity .5s}
+html.unlocking body>*:not(#gate){filter:none;transition:filter .6s}
+</style>
 </head>
 <body>
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="g-title">
+<div class="g-card">
+<span class="wm"><img src="" data-img="icon" alt=""><span class="wm-s"></span><span class="wm-t"><b>ROBOSHIFT</b><small>SHIFT HAPPENS</small></span></span>
+<h1 id="g-title">Even binnenlopen?</h1>
+<p>Deze site is nog in de keuken. Heb je het wachtwoord gekregen? Dan mag je alvast kijken.</p>
+<form id="g-form" autocomplete="off">
+<label for="g-pw">Wachtwoord</label>
+<input id="g-pw" type="password" autocomplete="current-password" required autofocus>
+<button class="btn btn-primary" type="submit">Bekijk de site</button>
+<div class="g-err" id="g-err" aria-live="polite"></div>
+</form>
+</div>
+</div>
+<script>
+(function(){
+var f=document.getElementById("g-form"),i=document.getElementById("g-pw"),g=document.getElementById("gate"),err=document.getElementById("g-err");
+async function h(s){var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("")}
+f.addEventListener("submit",async function(e){e.preventDefault();
+ if(await h(i.value)===GATE_HASH){try{localStorage.setItem("rs-gate",GATE_HASH)}catch(x){}
+  var d=document.documentElement;d.classList.add("unlocking");g.classList.add("open");
+  requestAnimationFrame(function(){d.classList.remove("locked")});
+  setTimeout(function(){g.remove();d.classList.remove("unlocking")},600);
+ }else{err.textContent="Dat klopt niet. Probeer het nog eens.";g.classList.remove("shake");void g.offsetWidth;g.classList.add("shake");i.select()}
+});
+})();
+</script>
+
 <header class="nav">
 <div class="wrap">
 <a class="brand" href="#top" aria-label="RoboShift home"><span class="wm wm-nav"><img src="" data-img="icon" alt=""><span class="wm-s"></span><span class="wm-t"><b>ROBOSHIFT</b><small>SHIFT HAPPENS</small></span></span></a>
