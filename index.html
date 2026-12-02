@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="RoboShift maakt horecasoftware: Fill voor het bijvullen van je koelingen, live met je kassa, Loop voor een digitale mise en place-lijst en Pass als live scherm voor de bediening, met drankkansen en uitvragen op het juiste moment, Echo voor gastfeedback die elke review toetst aan je kassadata, en Tip Tab: een fooienblokje bij de kassa dat elke fooi telt en eerlijk verdeelt naar gewerkte uren.">
+<meta name="description" content="RoboShift maakt horecasoftware: Fill voor het bijvullen van je koelingen, live met je kassa, Loop voor een digitale mise en place-lijst en Pass als live scherm voor de bediening, met drankkansen en uitvragen op het juiste moment, Echo voor gastfeedback die elke review toetst aan je kassadata, Tip Tab: een fooienblokje bij de kassa dat elke fooi telt en eerlijk verdeelt naar gewerkte uren, en Door: je eigen reserveringssysteem met tijdlijn, live met je kassa.">
 <link rel="icon" type="image/png" href="" data-img="icon">
 <title>RoboShift – Shift happens. RoboShift regelt het.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1010,6 +1010,32 @@ footer .meta a:hover{color:var(--fg)}
 .lp-load{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-size:14px}
 .lp-frame.on .lp-load{display:none}
 
+
+/* Door */
+:root{--rose:#f093b4}
+.c-door{--c:var(--rose)}
+.hero-apps .h-door{--c:var(--rose)}
+.soon.ro{color:var(--rose);border-color:rgba(240,147,180,.45)}
+.live-tt.ro{color:var(--rose);border-color:rgba(240,147,180,.45)}
+.h-xl em.ro,.dk-h em.ro,.tap-name em.ro,.tap-tag em.ro{color:var(--rose);font-style:normal}
+.checks.ro svg{color:var(--rose)}
+.btn-rose{background:var(--rose);color:#3a1020}
+.btn-rose:hover{background:#f5aec7}
+#door .tap-stage::before{background:radial-gradient(closest-side,rgba(240,147,180,.24),rgba(240,147,180,.06) 60%,transparent)}
+.door-stage img{border-radius:16px;border:1px solid var(--line);animation:none!important;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+#door .tap-spec b{color:var(--rose)}
+.door-phone{text-align:center}
+.door-phone img{width:100%;max-width:320px;border-radius:28px;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.door-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2.2fr);gap:18px;align-items:start;margin-top:28px}
+.door-row figure{margin:0;text-align:center}
+.door-row img{display:block;width:100%;height:auto;border-radius:20px;border:1px solid var(--line)}
+.door-row figcaption{margin-top:8px;font-size:14px;line-height:1.35;color:var(--muted)}
+.door-row figcaption b{display:block;color:var(--fg);font-weight:600}
+@media (max-width:820px){.door-row{grid-template-columns:1fr 1fr}.door-row .wide{grid-column:1/-1}}
+.tabbar{grid-template-columns:repeat(6,minmax(0,1fr))}
+.hero-apps{grid-template-columns:repeat(6,1fr)}
+@media(max-width:1100px){.hero-apps{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){.hero-apps{grid-template-columns:repeat(2,1fr)}.hero-apps .h-tip{grid-column:auto;aspect-ratio:5/6}}
 </style>
 <script>document.documentElement.className+=" js"</script>
 <meta name="robots" content="noindex,nofollow">
@@ -1073,7 +1099,7 @@ f.addEventListener("submit",async function(e){e.preventDefault();
 <div class="wrap">
 <a class="brand" href="#top" aria-label="RoboShift home"><span class="wm wm-nav"><img src="" data-img="icon" alt=""><span class="wm-s"></span><span class="wm-t"><b>ROBOSHIFT</b><small>SHIFT HAPPENS</small></span></span></a>
 <nav class="nav-links" aria-label="Hoofdmenu">
-<a href="#fill">Fill</a><a href="#loop">Loop</a><a href="#pass">Pass</a><a href="#echo">Echo</a><a href="#tip">Tip Tab</a><a href="#over">Over ons</a><a href="#faq">Vragen</a>
+<a href="#fill">Fill</a><a href="#loop">Loop</a><a href="#pass">Pass</a><a href="#echo">Echo</a><a href="#tip">Tip Tab</a><a href="#door">Door</a><a href="#over">Over ons</a><a href="#faq">Vragen</a>
 </nav>
 <a class="btn btn-primary" href="#demo">Demo aanvragen</a>
 </div>
@@ -1096,9 +1122,9 @@ f.addEventListener("submit",async function(e){e.preventDefault();
 </div>
 </div>
 
-<div class="wrap ha-wrap"><div class="hero-apps"><a class="h-fill" href="#fill" aria-label="Bekijk Fill"><img src="img/sfeer/fill-1.webp?v=5" alt="" style="object-position:62% center" loading="eager"><span class="ha-soon">Coming soon</span><span class="ha-t"><b>Fill<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></b><span>Volle koelingen, live met je kassa</span></span></a><a class="h-loop" href="#loop" aria-label="Bekijk Loop"><img src="img/sfeer/loop-3.webp?v=5" alt="" style="object-position:72% center" loading="eager"><span class="ha-t"><b>Loop<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></b><span>De mise en place samen op één lijst</span></span></a><a class="h-pass" href="#pass" aria-label="Bekijk Pass"><img src="img/sfeer/pass-3.webp?v=5" alt="" style="object-position:38% center" loading="eager"><span class="ha-soon">Coming soon</span><span class="ha-t"><b>Pass<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></b><span>Meer drankjes, op het juiste moment</span></span></a><a class="h-echo" href="#echo" aria-label="Bekijk Echo"><img src="img/sfeer/echo-2.webp" alt="" style="object-position:48% center" loading="eager"><span class="ha-soon">Coming soon</span><span class="ha-t"><b>Echo<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></b><span>Eén tik aan tafel na het afrekenen</span></span></a><a class="h-tip" href="#tip" aria-label="Bekijk Tip Tab"><img src="img/tiptab-hero.webp" alt="" loading="eager"><span class="ha-t"><b>Tip Tab<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></b><span>Draai, tik, fooi geteld</span></span></a></div></div>
+<div class="wrap ha-wrap"><div class="hero-apps"><a class="h-fill" href="#fill" aria-label="Bekijk Fill"><img src="img/sfeer/fill-1.webp?v=5" alt="" style="object-position:62% center" loading="eager"><span class="ha-soon">Coming soon</span><span class="ha-t"><b>Fill<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></b><span>Volle koelingen, live met je kassa</span></span></a><a class="h-loop" href="#loop" aria-label="Bekijk Loop"><img src="img/sfeer/loop-3.webp?v=5" alt="" style="object-position:72% center" loading="eager"><span class="ha-t"><b>Loop<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></b><span>De mise en place samen op één lijst</span></span></a><a class="h-pass" href="#pass" aria-label="Bekijk Pass"><img src="img/sfeer/pass-3.webp?v=5" alt="" style="object-position:38% center" loading="eager"><span class="ha-soon">Coming soon</span><span class="ha-t"><b>Pass<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></b><span>Meer drankjes, op het juiste moment</span></span></a><a class="h-echo" href="#echo" aria-label="Bekijk Echo"><img src="img/sfeer/echo-2.webp" alt="" style="object-position:48% center" loading="eager"><span class="ha-soon">Coming soon</span><span class="ha-t"><b>Echo<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></b><span>Eén tik aan tafel na het afrekenen</span></span></a><a class="h-tip" href="#tip" aria-label="Bekijk Tip Tab"><img src="img/tiptab-hero.webp" alt="" loading="eager"><span class="ha-t"><b>Tip Tab<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></b><span>Draai, tik, fooi geteld</span></span></a><a class="h-door" href="#door" aria-label="Bekijk Door"><img src="img/door-tijdlijn.webp" alt="" style="object-position:30% center" loading="eager"><span class="ha-soon">Coming soon</span><span class="ha-t"><b>Door<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></b><span>Reserveren zonder commissie</span></span></a></div></div>
 <div class="wrap ha-wrap day-wrap">
-<div class="day" id="day" aria-label="Een dag in de horeca met de momenten waarop Loop, Pass, Fill, Echo en Tip Tab het werk doen">
+<div class="day" id="day" aria-label="Een dag in de horeca met de momenten waarop Loop, Pass, Fill, Echo, Tip Tab en Door het werk doen">
 <div class="day-h"><b>Een dag met RoboShift</b><span class="day-now" id="day-now"><i></i>nu <b class="num" id="day-time">20:00</b></span></div>
 <div class="day-body">
 <div class="day-ov" aria-hidden="true"><div class="day-parts"><span style="left:0.000%;width:22.222%">Prep</span><span style="left:22.222%;width:16.667%">Lunch</span><span style="left:38.889%;width:16.667%">Borrel</span><span style="left:55.556%;width:22.222%">Diner</span><span style="left:77.778%;width:22.222%">Avond</span></div><div class="day-line" id="day-line"></div></div>
@@ -1108,6 +1134,7 @@ f.addEventListener("submit",async function(e){e.preventDefault();
 <a class="dr c-fill" href="#fill" data-s="15" data-e="26"><span class="dr-n"><b>Fill</b><small>tijdens de shift</small></span><span class="dr-t"><span class="dr-bar" style="--s:38.889%;--w:61.111%"><em>koelingen vol, live met de kassa</em></span></span></a>
 <a class="dr c-echo" href="#echo" data-s="13" data-e="24"><span class="dr-n"><b>Echo</b><small>na het afrekenen</small></span><span class="dr-t"><span class="dr-bar" style="--s:27.778%;--w:61.111%"><em>Echo Tab op tafel, meteen een melding</em></span></span></a>
 <a class="dr c-tip" href="#tip" data-s="11" data-e="26"><span class="dr-n"><b>Tip Tab</b><small>de hele dag</small></span><span class="dr-t"><span class="dr-bar" style="--s:16.667%;--w:83.333%"><em>elke fooi ingedraaid, zakjes kloppen vanzelf</em></span></span></a>
+<a class="dr c-door" href="#door" data-s="8" data-e="24"><span class="dr-n"><b>Door</b><small>bij de deur</small></span><span class="dr-t"><span class="dr-bar" style="--s:0%;--w:88.889%"><em>online boekingen binnen, tijdlijn bij de deur</em></span></span></a>
 <div class="day-ax" aria-hidden="true"><span></span><span class="day-ticks"><span style="left:0.000%">08:00</span><span style="left:16.667%">11:00</span><span style="left:33.333%">14:00</span><span style="left:50.000%">17:00</span><span style="left:66.667%">20:00</span><span style="left:83.333%">23:00</span><span style="left:100.000%">02:00</span></span></div>
 </div>
 <p class="day-cap">Klik op een app om hem uit te proberen.</p>
@@ -1117,7 +1144,7 @@ f.addEventListener("submit",async function(e){e.preventDefault();
 <section class="apps" id="apps" data-app="fill">
 <div class="wrap">
 <div class="apps-head rv">
-<div><div class="eyebrow">De apps</div><h2 style="margin-top:12px">Vijf apps, één shift.</h2></div>
+<div><div class="eyebrow">De apps</div><h2 style="margin-top:12px">Zes apps, één shift.</h2></div>
 <p>Kies een app en klik gerust rond. Alles draait met voorbeeldgegevens uit Eetcafé de Kwikkel.</p>
 </div>
 <div class="switch">
@@ -1127,6 +1154,7 @@ f.addEventListener("submit",async function(e){e.preventDefault();
 <button type="button" class="app-tab c-pass" role="tab" id="t-pass" aria-controls="pass" aria-selected="false" tabindex="-1" data-app="pass"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4M6.5 9h4M6.5 12.5h7"/></svg></span><div><b>Pass</b><span>Drankjes &amp; uitvragen</span></div><span class="soon">coming soon</span></button>
 <button type="button" class="app-tab c-echo" role="tab" id="t-echo" aria-controls="echo" aria-selected="false" tabindex="-1" data-app="echo"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 14.5s1.5 2 4 2 4-2 4-2M9 9.5h.01M15 9.5h.01"/></svg></span><div><b>Echo</b><span>Gastfeedback</span></div><span class="soon vi">coming soon</span></button>
 <button type="button" class="app-tab c-tip" role="tab" id="t-tip" aria-controls="tip" aria-selected="false" tabindex="-1" data-app="tip"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M14.8 8.6a3.6 3.6 0 1 0 0 6.8M7.5 11h5M7.5 13.4h5"/></svg></span><div><b>Tip Tab</b><span>Fooi</span></div><span class="live-tt">live</span></button>
+<button type="button" class="app-tab c-door" role="tab" id="t-door" aria-controls="door" aria-selected="false" tabindex="-1" data-app="door"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4.5A1.5 1.5 0 0 1 6.5 3h11A1.5 1.5 0 0 1 19 4.5V21M3 21h18M14.5 12.5h.01"/></svg></span><div><b>Door</b><span>Reserveren</span></div><span class="soon ro">coming soon</span></button>
 </div>
 </div>
 
@@ -1594,7 +1622,66 @@ f.addEventListener("submit",async function(e){e.preventDefault();
 <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0M8 15.5a5.5 5.5 0 0 1 8 0M12 19h.01"/></svg><b>Updates via wifi</b><span>Nieuwe functies komen vanzelf binnen. In het dashboard zie je per blokje of alles goed gaat.</span></div>
 </div>
 <p class="example">Tip Tab draait sinds eind november 2026 elke dag in Eetcafé de Kwikkel. Je hebt er geen kassakoppeling voor nodig. Uren komen uit Nostradamus, of je vult ze zelf in. Alle namen en bedragen hierboven zijn voorbeelden.</p>
+<div class="next-app"><button type="button" data-go="door">Volgende app <b>Door</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+</div>
+<div class="app-panel" id="door" role="tabpanel" aria-labelledby="t-door" hidden>
+<div class="tap" id="door-hero">
+<span class="live-chip"><span class="dot"></span><b style="color:var(--fg);font-weight:600">Door</b><span class="tap-sub"> · reserveren, van website tot tafel</span> <span class="live-tt ro">draait in de Kwikkel</span></span>
+<h2 class="tap-name">Door<em class="ro">.</em></h2>
+<p class="tap-tag">Je eigen reserveringssysteem. Gasten boeken op je website, jij ziet de avond op <em class="ro">één tijdlijn</em>, en de kassa vertelt wie er binnen is.</p>
+<div class="tap-stage door-stage"><img src="img/door-tijdlijn.webp" width="1600" height="1000" alt="Door: de tijdlijn van een dag met tafels onder elkaar, reserveringen als balken, de drukte bovenaan en een rode lijn op het huidige tijdstip" decoding="async" loading="lazy"></div>
+<div class="cta-row">
+<a class="btn btn-rose" href="#demo">Plan een demo van Door</a>
+<a class="btn btn-ghost" href="#door-gast">Zo boekt de gast</a>
+</div>
+<div class="tap-specs">
+<div class="tap-spec"><b>€ 0</b><span>Geen commissie per gast. Elke boeking is van jou.</span></div>
+<div class="tap-spec"><b>1 tijdlijn</b><span>Lunch en diner per tafel, op telefoon, tablet en laptop.</span></div>
+<div class="tap-spec"><b>Live</b><span>Gekoppeld aan de kassa: wie binnen is en wat er op de bon staat.</span></div>
+<div class="tap-spec"><b>EU</b><span>Gegevens in Europa, AVG geregeld en gasten wissen na drie jaar.</span></div>
+</div>
+</div>
+<div class="split ec-hero tt-split" id="door-gast">
+<div>
+<span class="live-chip"><span class="dot"></span><b style="color:var(--fg);font-weight:600">Door</b> · online reserveren</span>
+<h2 class="h-xl">De gast boekt, <em class="ro">jij bepaalt de regels</em>.</h2>
+<p class="lead">Op je website kiest de gast een arrangement of gewoon een tafel, het aantal personen, de dag en de tijd. Door kijkt welke tafels vrij zijn en welke combinaties passen. Bij een vroege tafel ziet de gast meteen tot hoe laat hij blijft, zodat je de tafel nog een keer verkoopt.</p>
+<ul class="checks ro">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Per service eigen tijden, gesloten dagen en een eigen bevestigingsmail</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Eindtijd alleen bij de aanvangstijden die jij kiest</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Arrangementen zoals high tea of een stamppotavond, met foto en prijs</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>De gast wijzigt of annuleert zelf via de link in de mail</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>In je eigen kleuren en letters, als knop of los op je site</li>
+</ul>
+<div class="cta-row">
+<a class="btn btn-rose" href="#demo">Plan een demo van Door</a>
+<a class="btn btn-ghost" href="#door-schermen">Bekijk de schermen</a>
+</div>
+</div>
+<div class="door-phone"><img src="img/door-2-gast.webp" width="780" height="1688" alt="De reserveerpagina op een telefoon: arrangementen zoals high tea, stamppotavond en lunchdeal, en gewoon een tafel" loading="lazy" decoding="async"><p class="ec-capx">De reserveerpagina, in de stijl van je eigen zaak.</p></div>
+</div>
+<div class="et" id="door-schermen">
+<div class="ek-head">
+<div class="eyebrow">Zo werkt Door</div>
+<h3 class="dk-h">Van boeking tot <em class="ro">bon</em>.</h3>
+<p class="body">Het team ziet de dag op de telefoon of de tablet bij de deur. Een nieuwe reservering zet je er in een paar tikken bij: dag, aantal personen en de tijd via een schuifliniaal. In de Cijfers zie je wanneer het druk is en hoe gasten boeken.</p>
+</div>
+<div class="door-row" aria-label="Zo werkt Door, in drie schermen">
+<figure><img src="img/door-1-dag.webp" width="780" height="1688" alt="De dag op een telefoon: aantallen bovenaan, lunch en diner, en de tijdlijn per tafel" loading="lazy" decoding="async"><figcaption><b>De dag</b>Wie er komt, wie er binnen is</figcaption></figure>
+<figure><img src="img/door-3-maand.webp" width="780" height="1688" alt="Een maandkaart waarin drukke dagen donkerder kleuren" loading="lazy" decoding="async"><figcaption><b>Maandkaart</b>In één blik waar nog plek is</figcaption></figure>
+<figure class="wide"><img src="img/door-cijfers.webp" width="1600" height="1000" alt="Cijfers: gasten per dag, drukte per uur en weekdag, en hoe gasten boeken" loading="lazy" decoding="async"><figcaption><b>Cijfers</b>Drukte, no-shows en vaste gasten</figcaption></figure>
+</div>
+<p class="ec-capx">Schermen uit Door, met voorbeeldgegevens.</p>
+</div>
+<div class="tt-more" aria-label="Meer in Door">
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M9 7h6M9 11h6M9 15h3"/></svg><b>Live met de kassa</b><span>Opent de kassa een tafel, dan staat de gast vanzelf op binnen. De bon komt bij zijn gastkaart.</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1-3.8 4-6 7.5-6s6.5 2.2 7.5 6"/></svg><b>Gasten herkennen</b><span>Vaste gast, jarig of een opmerking van vorige keer: het staat bij de reservering.</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg><b>Nieuwsbrief</b><span>Mail gasten die lang niet zijn geweest of vaak komen. Met afmeldlink, netjes volgens de AVG.</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 19.5 6v6c0 4.4-3.2 7.6-7.5 8.5C7.7 19.6 4.5 16.4 4.5 12V6Z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg><b>Veilig</b><span>Inloggen met een code op je telefoon, een rol per medewerker en alles vastgelegd.</span></div>
+</div>
+<p class="example">Door is gebouwd in en voor Eetcafé de Kwikkel, als vervanger van een abonnement op een reserveringsplatform. De kassakoppeling werkt nu met unTill. Alle namen en aantallen hierboven zijn voorbeelden.</p>
 <div class="next-app"><button type="button" data-go="fill">Terug naar <b>Fill</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+
 </div>
 </div>
 </section>
@@ -1608,12 +1695,12 @@ f.addEventListener("submit",async function(e){e.preventDefault();
 <h2 style="font-size:clamp(36px,4.6vw,58px);margin-top:14px">Gebouwd achter de bar.</h2>
 <blockquote>Elke shift dezelfde vragen: wat moet er nog bijgevuld worden, is de mise en place af, en hoe lang wacht tafel 6 al?</blockquote>
 <p class="body">RoboShift is begonnen bij Eetcafé de Kwikkel in Medemblik. Lijstjes raakten kwijt, koelingen stonden halfleeg op het drukste moment en niemand wist wat er al gedaan was. Dus bouwden we software die het gewoon weet.</p>
-<p class="body">Fill, Loop, Pass, Echo en Tip Tab zijn daar ontstaan, tussen de bonnen en de bestellingen door. Wat in onze eigen zaak werkt, maken we beschikbaar voor andere horecazaken. Shift happens: op een drukke avond gebeurt altijd wel iets onverwachts. RoboShift zorgt dat de vaste klussen gewoon doorlopen, zodat je team kan bewegen in plaats van zoeken.</p>
+<p class="body">Fill, Loop, Pass, Echo, Tip Tab en Door zijn daar ontstaan, tussen de bonnen en de bestellingen door. Wat in onze eigen zaak werkt, maken we beschikbaar voor andere horecazaken. Shift happens: op een drukke avond gebeurt altijd wel iets onverwachts. RoboShift zorgt dat de vaste klussen gewoon doorlopen, zodat je team kan bewegen in plaats van zoeken.</p>
 </div>
 </div>
 <div class="who-h rv" id="voor-wie">
 <h3>Voor elke zaak met een bar en een keuken.</h3>
-<p>Fill werkt nu met unTill. Gebruik je een andere kassa? Vraag het ons, dan kijken we wat er kan. Loop, Echo en Tip Tab hebben geen kassa nodig en werken in elke zaak.</p>
+<p>Fill werkt nu met unTill. Gebruik je een andere kassa? Vraag het ons, dan kijken we wat er kan. Loop, Echo en Tip Tab hebben geen kassa nodig en werken in elke zaak. Door werkt ook zonder kassa; met unTill ziet het bovendien wie er binnen is.</p>
 </div>
 <div class="who">
 <div><b>Cafés &amp; eetcafés</b><span>Drukke avonden, veel flessen</span></div>
@@ -1640,9 +1727,10 @@ f.addEventListener("submit",async function(e){e.preventDefault();
 <details><summary>Hoe weet Echo welke review bij welke tafel hoort?</summary><p>Via een QR-code op de nota hoort een review direct bij de juiste rekening. Komt de gast via het bierviltje of de toiletspiegel, dan vraagt Echo om het tafelnummer en zoekt de rekening er zelf bij.</p></details>
 <details><summary>Stuurt Echo alleen tevreden gasten naar Google?</summary><p>Nee. Dat heet review gating en mag niet van Google. Wil je je Google-reviewlink tonen, dan ziet iedere gast hem na afloop, of de review nu goed of slecht was.</p></details>
 <details><summary>Wat kost het?</summary><p>Dat hangt af van je zaak en welke app je gebruikt. Tijdens de demo laten we alles zien en krijg je een prijs die past bij jouw situatie.</p></details>
+<details><summary>Wat kost Door per reservering?</summary><p>Niets. Je betaalt geen commissie per gast of per boeking zoals bij veel reserveringsplatforms. De gegevens van je gasten blijven van jou en staan in Europa.</p></details>
 <details><summary>Hoe verdeelt Tip Tab de fooi?</summary><p>Per dag, naar gewerkte uren. Wie op een dag werkte, deelt alleen in de fooi van die dag. Een zakje maak je per persoon, wanneer jij wilt: na een week, midden in de week of als iemand erom vraagt. Het bedrag wordt naar beneden afgerond op hele euro's, zodat je het contant kunt uitbetalen.</p></details>
 <details><summary>Waar haalt Tip Tab de gewerkte uren vandaan?</summary><p>Gebruik je Nostradamus, dan haalt Tip Tab elke nacht de gewerkte uren op en kijkt het de dagen ervoor nog eens na op correcties. Nieuwe collega's komen er vanzelf bij. Geen Nostradamus? Dan vul je de uren per dag zelf in, alle collega's staan meteen in beeld.</p></details>
-<details><summary>Waarom heet het RoboShift?</summary><p>Omdat alles draait om je shift. Met Loop begin je goed voorbereid, Fill houdt je bar op peil als het druk wordt, Pass laat de bediening zien welke tafel toe is aan een drankje of klaar is om uit te vragen, Echo laat je horen hoe het bij de gast viel, Tip Tab telt de fooi en verdeelt hem eerlijk, en aan het eind staat de lijst voor de volgende shift al klaar. RoboShift is de collega die elke dienst meedraait.</p></details>
+<details><summary>Waarom heet het RoboShift?</summary><p>Omdat alles draait om je shift. Met Loop begin je goed voorbereid, Fill houdt je bar op peil als het druk wordt, Pass laat de bediening zien welke tafel toe is aan een drankje of klaar is om uit te vragen, Echo laat je horen hoe het bij de gast viel, Tip Tab telt de fooi en verdeelt hem eerlijk, Door zet je gasten op de juiste tafel, en aan het eind staat de lijst voor de volgende shift al klaar. RoboShift is de collega die elke dienst meedraait.</p></details>
 <details><summary>Kan ik het eerst zien werken?</summary><p>Ja. Vraag een demo aan, dan laten we Fill en Loop zien zoals ze werken bij Eetcafé de Kwikkel.</p></details>
 </div>
 </div>
@@ -1917,7 +2005,7 @@ faces.addEventListener('click',function(e){
 <script>
 // ---- App-wisselaar: één app tegelijk, via tabs, links (#fill, #loop, #pass, #echo, #tip) of 'volgende app' ----
 (function(){
-var APPS=['fill','loop','pass','echo','tip'], sec=document.getElementById('apps'); if(!sec) return;
+var APPS=['fill','loop','pass','echo','tip','door'], sec=document.getElementById('apps'); if(!sec) return;
 var tabs=[].slice.call(sec.querySelectorAll('.app-tab'));
 function show(id,opts){
   opts=opts||{};
